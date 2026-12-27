@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anonymous Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="chat-app">
+
+    <header class="topbar">
+      <div class="logo">💬</div>
+      <div>
+        <h1>Anonymous Chat</h1>
+        <p>Chat freely with everyone.</p>
+      </div>
+      <span class="online-status">● Online</span>
+    </header>
+
+    <main class="chat-area">
+      <div class="welcome" id="welcome">
+        <h2>Welcome to Anonymous Chat! 👋</h2>
+        <p>Join the room and start chatting.</p>
+      </div>
+      <div id="messages" class="messages"></div>
+    </main>
+
+    <form id="joinForm" class="join-form">
+      <input id="username" type="text" maxlength="30"
+        placeholder="Choose any username" required>
+      <button type="submit">Join Chat</button>
+    </form>
+
+    <form id="chatForm" class="chat-form" hidden>
+      <input id="messageInput" type="text" maxlength="1000"
+        placeholder="Type your message..." required>
+      <button type="submit">Send ➤</button>
+    </form>
+
+    <p id="status" class="status">
+      Welcome! Enter your username to join.
+    </p>
+
+  </div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
